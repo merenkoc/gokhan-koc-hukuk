@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/erenk/claude-projelerimiz/**)",
+      "Read(//c/Users/erenk/**)",
+      "Bash(curl *)",
+      "Bash(pip install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(pip3 install *)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"C:\\\\Users\\\\erenk\\\\claude-projelerimiz\\\\gokhan-koc-hukuk\\\\logo2.png\"\\); $bmp = New-Object System.Drawing.Bitmap\\($img\\); $p = $bmp.GetPixel\\(0,0\\); Write-Output \"corner: $\\($p.A\\),$\\($p.R\\),$\\($p.G\\),$\\($p.B\\)\"; $p2 = $bmp.GetPixel\\(180,45\\); Write-Output \"center: $\\($p2.A\\),$\\($p2.R\\),$\\($p2.G\\),$\\($p2.B\\)\")",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"C:\\\\Users\\\\erenk\\\\claude-projelerimiz\\\\gokhan-koc-hukuk\\\\favicon.png\"\\); $bmp = New-Object System.Drawing.Bitmap\\($img\\); $red = $bmp.GetPixel\\(120,150\\); Write-Output \"red: $\\($red.A\\),$\\($red.R\\),$\\($red.G\\),$\\($red.B\\)\"; $dark = $bmp.GetPixel\\(280,250\\); Write-Output \"dark: $\\($dark.A\\),$\\($dark.R\\),$\\($dark.G\\),$\\($dark.B\\)\")",
+      "Skill(run)",
+      "Bash(ls .claude/skills)",
+      "Bash(ls .claude)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(python -c \"import playwright\")",
+      "Bash(grep -o '.\\\\{0,30\\\\}lang-btn.\\\\{0,80\\\\}')",
+      "Bash(pkill -f \"http.server 8124\")",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
